@@ -42,9 +42,9 @@ so_agg = heatmap_df[heatmap_df['US Region'] == 'South'].groupby(['Hour', 'Month'
 we_agg = heatmap_df[heatmap_df['US Region'] == 'West'].groupby(['Hour', 'Month'])['Severe_Crashes'].sum().unstack(fill_value=0)
 
 
-'''build figure && set up traces
-set color intensity to percentage values for hour+month
-set to display hour+month stats on hover'''
+#build figure && set up traces
+#set color intensity to percentage values for hour+month
+#set to display hour+month stats on hover
 fig1 = go.Figure()
 
 #1 all regions
@@ -83,8 +83,7 @@ fig1.add_trace(go.Heatmap(
 ))
 
 
-'''layout
-dropdown behavior & choices'''
+#layout dropdown behavior & choices
 fig1.update_layout(
     title_text='Severe Accident Volume by Time and Month',
     height=750, width=1000, #fig size
